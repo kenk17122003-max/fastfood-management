@@ -1,0 +1,15 @@
+D:\Jollibee\DAL_Jollibee\bin\Jollibee_FinalBuild\DAL_Jollibee.dll.config
+D:\Jollibee\DAL_Jollibee\bin\Jollibee_FinalBuild\DAL_Jollibee.dll
+D:\Jollibee\DAL_Jollibee\bin\Jollibee_FinalBuild\DAL_Jollibee.pdb
+D:\Jollibee\DAL_Jollibee\bin\Jollibee_FinalBuild\ET_Jollibee.dll
+D:\Jollibee\DAL_Jollibee\bin\Jollibee_FinalBuild\ET_Jollibee.pdb
+D:\Jollibee\DAL_Jollibee\obj\Release\DAL_Jollibee.csproj.AssemblyReference.cache
+D:\Jollibee\DAL_Jollibee\obj\Release\DAL_Jollibee.csproj.CoreCompileInputs.cache
+D:\Jollibee\DAL_Jollibee\obj\Release\DAL_Joll.0ECC337D.Up2Date
+D:\Jollibee\DAL_Jollibee\obj\Release\DAL_Jollibee.dll
+D:\Jollibee\DAL_Jollibee\obj\Release\DAL_Jollibee.pdb
+D:\Jollibee\DAL_Jollibee\bin\Release\DAL_Jollibee.dll.config
+D:\Jollibee\DAL_Jollibee\bin\Release\DAL_Jollibee.dll
+D:\Jollibee\DAL_Jollibee\bin\Release\DAL_Jollibee.pdb
+D:\Jollibee\DAL_Jollibee\bin\Release\ET_Jollibee.dll
+D:\Jollibee\DAL_Jollibee\bin\Release\ET_Jollibee.pdb

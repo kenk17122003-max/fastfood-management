@@ -1,0 +1,8 @@
+D:\Jollibee\ET_Jollibee\bin\Jollibee_FinalBuild\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\bin\Jollibee_FinalBuild\ET_Jollibee.pdb
+D:\Jollibee\ET_Jollibee\obj\Release\ET_Jollibee.csproj.AssemblyReference.cache
+D:\Jollibee\ET_Jollibee\obj\Release\ET_Jollibee.csproj.CoreCompileInputs.cache
+D:\Jollibee\ET_Jollibee\obj\Release\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\obj\Release\ET_Jollibee.pdb
+D:\Jollibee\ET_Jollibee\bin\Release\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\bin\Release\ET_Jollibee.pdb

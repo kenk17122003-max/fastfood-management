@@ -1,0 +1,332 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Final\\Jollibee_v2\\Jollibee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|d:\\final\\jollibee_v2\\jollibee\\gui_jollibee\\ucquanlydonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\ucquanlydonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\frminhoadoncrystal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\frminhoadoncrystal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\hoadonbanhang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\hoadonbanhang.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\ucquanlydonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\ucquanlydonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\ucquanlytiecsinhnhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\ucquanlytiecsinhnhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\ucquanlytiecsinhnhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\ucquanlytiecsinhnhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\ucquanlyvanhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\ucquanlyvanhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\frmquanlychinhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\frmquanlychinhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\frmquanlychinhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\frmquanlychinhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\frmbaocaochiphivanhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\frmbaocaochiphivanhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\frmbaocaokpichinhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\frmbaocaokpichinhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\frmbaocaodoanhthungay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\frmbaocaodoanhthungay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\baocaochiphivanhanh.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\baocaochiphivanhanh.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\baocaokpichinhanh.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\baocaokpichinhanh.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\baocaodoanhthungay.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\baocaodoanhthungay.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DC51377-90C2-4B92-85BC-5B1597E58813}|ET_Jollibee\\ET_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\et_jollibee\\et_baocaokpi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DC51377-90C2-4B92-85BC-5B1597E58813}|ET_Jollibee\\ET_Jollibee.csproj|solutionrelative:et_jollibee\\et_baocaokpi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FEBE279-5B54-4981-9F50-A1B5393233C6}|DAL_Jollibee\\DAL_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\dal_jollibee\\jollibee_data.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{1FEBE279-5B54-4981-9F50-A1B5393233C6}|DAL_Jollibee\\DAL_Jollibee.csproj|solutionrelative:dal_jollibee\\jollibee_data.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|D:\\Final\\Jollibee_v2\\Jollibee\\gui_jollibee\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{77B308BE-DF8F-406C-AE48-944422B49764}|GUI_Jollibee\\GUI_Jollibee.csproj|solutionrelative:gui_jollibee\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmInHoaDonCrystal.cs [Design]",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmInHoaDonCrystal.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\frmInHoaDonCrystal.cs",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmInHoaDonCrystal.cs [Design]",
+              "RelativeToolTip": "GUI_Jollibee\\frmInHoaDonCrystal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:41:06.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HoaDonBanHang.rpt",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\HoaDonBanHang.rpt",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\HoaDonBanHang.rpt",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\HoaDonBanHang.rpt",
+              "RelativeToolTip": "GUI_Jollibee\\HoaDonBanHang.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPESURBVDhPrZRLaFxVHMZ/59w7k8lkJpmZTDJ5m1pJ2iY0JoWA0aKFUK1dtF2I2ampoggiSHAjaHFVRBA3FXSjuJFaqDbFCl1Z00JNMkmahGIe5lHznplM7rxn7sNFHp1JuvQPH/f\u002Bz\u002BX73fP4OPB/lmVZIr9v6XjhzKs9736WP/akWpieHLz63eUP9o8DqPmNq9TjP9r6bGfbYT\u002BKIhEU/A\u002BAfzdijHgrqvVcNn37\u002BvdfxrYia/nflfymrrGp7flTr1w42VaL112Mx1WEz\u002B3Am6dYMkvWspWdfK6zfT0ciW6GNlaSCW1zlyHzgQACkEKQSOXYjKWJ7FMyo\u002BN22jlxrK645\u002BJHl9u7ul9zl/kCu/4DwL0SIJ4kYD2a5MbALFoyy9me9z7tPv9G367tAHB31xQhUOS2sjLN71Y/q2KJ\u002BoCbrpYaOo9W0dVaw6G68uKSkmLHrr8AKIRASoFg\u002BymlJC5jPLDGuBm/zg9b3zIpBgn4SqjakcthQ5GPMfuAIHemKIQgYoSYNv5mSjzkYXKCX\u002BPX\u002BCX\u002BMxO5UeTO7IUoTIJUnJUOxVlZqjgrPcJe5jQtiWFapK0EwXSQgdQAhpKlyCzCMAxua7e4Ev6KSC6EJYwDQLX63NWXwGwD/KLS0Ta9YhGJ5ehP3GQmM4OOQTQVJbapoRs6mBAMD/H\u002BSi9fH7\u002BCoLgQ\u002BM2Hx52ZXM4T1nLVsysZ7\u002Bh8lks/hVA9TYQDc0QDQSyXiTQU0mMZMktpGqob6Xv9YyodFUREvAAo9djClBlf/LPOHbvTeVidaWlwsBzOMjvl59FYK\u002BH5p0mqcaQuMZZ02tUOLh57mxcrTuGyuQ4sWYnqZRvB0cl5IVhorPVWHGkoOe2wq8yuGYRXKxBZP3ZviOTWMk\u002Bl63mzs5e3unsRYvtAVsNxgsPDg2N/3bkFoMxO3GV24p6ZzNkSamnVM7XV5RdOd/hY2zLZ0EySIS/WP0ewe4J8/vInnGs7jyrlXrzWIilGgkODI/e3gXuxGb//G\u002BN3b2C3qZQU22muKaLBb8PpUPAWldN36BJNzlYsQMidiElQ5OOoFQDTCY1UYgshBaYliabAEJIyl4q3xI7fFkA17ZimubfcfB0AAugGbCZgcCbNUsRCURTq/ZLmgE5US7IcirO0EWNxXdtTKqsj84AF96GQiqZb9rnxxXSlXcXRWCFwq3rSXxQLLS5HE\u002BFNLYuRMjIpzcr3hdaXF3bfC4A1PsfI2RO\u002BLzI5/Z14It28Fc\u002BytBYfnZze\u002BHFqbm0opxuPHtzr14b/uJbL9\u002BXXf8LCnE6KaQGDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-06T13:32:51.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ucQuanLyDonHang.cs",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\ucQuanLyDonHang.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\ucQuanLyDonHang.cs",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\ucQuanLyDonHang.cs",
+              "RelativeToolTip": "GUI_Jollibee\\ucQuanLyDonHang.cs",
+              "ViewState": "AgIAABoIAAAAAAAAAAAiwCsIAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T17:01:47.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ucQuanLyTiecSinhNhat.cs",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\ucQuanLyTiecSinhNhat.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\ucQuanLyTiecSinhNhat.cs",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\ucQuanLyTiecSinhNhat.cs",
+              "RelativeToolTip": "GUI_Jollibee\\ucQuanLyTiecSinhNhat.cs",
+              "ViewState": "AgIAAOsEAAAAAAAAAAAcwOgEAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:04:21.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ucQuanLyTiecSinhNhat.cs [Design]",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\ucQuanLyTiecSinhNhat.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\ucQuanLyTiecSinhNhat.cs",
+              "ToolTip": "C:\\Users\\Tran Khai\\Downloads\\Jollibee\\Jollibee\\GUI_Jollibee\\ucQuanLyTiecSinhNhat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:04:17.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmQuanLyChiNhanh.cs",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmQuanLyChiNhanh.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\frmQuanLyChiNhanh.cs",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmQuanLyChiNhanh.cs",
+              "RelativeToolTip": "GUI_Jollibee\\frmQuanLyChiNhanh.cs",
+              "ViewState": "AgIAAOQEAAAAAAAAAAAAAPQEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:26:13.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ucQuanLyVanHanh.cs",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\ucQuanLyVanHanh.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\ucQuanLyVanHanh.cs",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\ucQuanLyVanHanh.cs",
+              "RelativeToolTip": "GUI_Jollibee\\ucQuanLyVanHanh.cs",
+              "ViewState": "AgIAAEYEAAAAAAAAAAAIwFkEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:31:01.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ucQuanLyDonHang.cs [Design]",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\ucQuanLyDonHang.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\ucQuanLyDonHang.cs",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\ucQuanLyDonHang.cs [Design]",
+              "RelativeToolTip": "GUI_Jollibee\\ucQuanLyDonHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T17:01:45.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmQuanLyNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmQuanLyNhanVien.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\frmQuanLyNhanVien.cs",
+              "ToolTip": "C:\\Users\\Tran Khai\\Downloads\\Jollibee\\Jollibee\\GUI_Jollibee\\frmQuanLyNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:28:27.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmQuanLyChiNhanh.cs [Design]",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmQuanLyChiNhanh.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\frmQuanLyChiNhanh.cs",
+              "ToolTip": "C:\\Users\\Tran Khai\\Downloads\\Jollibee\\Jollibee\\GUI_Jollibee\\frmQuanLyChiNhanh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:26:07.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmQuanLyNhanVien.cs",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmQuanLyNhanVien.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\frmQuanLyNhanVien.cs",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmQuanLyNhanVien.cs",
+              "RelativeToolTip": "GUI_Jollibee\\frmQuanLyNhanVien.cs",
+              "ViewState": "AgIAAGIDAAAAAAAAAAAAwHgDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:23:58.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmBaoCaoChiPhiVanHanh.cs [Design]",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmBaoCaoChiPhiVanHanh.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\frmBaoCaoChiPhiVanHanh.cs",
+              "ToolTip": "C:\\Users\\Tran Khai\\Downloads\\Jollibee\\Jollibee\\GUI_Jollibee\\frmBaoCaoChiPhiVanHanh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T15:47:37.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmBaoCaoKPIChiNhanh.cs [Design]",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmBaoCaoKPIChiNhanh.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\frmBaoCaoKPIChiNhanh.cs",
+              "ToolTip": "D:\\Jollibee\\GUI_Jollibee\\frmBaoCaoKPIChiNhanh.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Jollibee\\GUI_Jollibee\\frmBaoCaoKPIChiNhanh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T15:47:09.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmBaoCaoDoanhThuNgay.cs [Design]",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\frmBaoCaoDoanhThuNgay.cs",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\frmBaoCaoDoanhThuNgay.cs",
+              "ToolTip": "D:\\Jollibee\\GUI_Jollibee\\frmBaoCaoDoanhThuNgay.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Jollibee\\GUI_Jollibee\\frmBaoCaoDoanhThuNgay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T15:46:24.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaoCaoChiPhiVanHanh.rpt",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\BaoCaoChiPhiVanHanh.rpt",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\BaoCaoChiPhiVanHanh.rpt",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\BaoCaoChiPhiVanHanh.rpt",
+              "RelativeToolTip": "GUI_Jollibee\\BaoCaoChiPhiVanHanh.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPESURBVDhPrZRLaFxVHMZ/59w7k8lkJpmZTDJ5m1pJ2iY0JoWA0aKFUK1dtF2I2ampoggiSHAjaHFVRBA3FXSjuJFaqDbFCl1Z00JNMkmahGIe5lHznplM7rxn7sNFHp1JuvQPH/f\u002Bz\u002BX73fP4OPB/lmVZIr9v6XjhzKs9736WP/akWpieHLz63eUP9o8DqPmNq9TjP9r6bGfbYT\u002BKIhEU/A\u002BAfzdijHgrqvVcNn37\u002BvdfxrYia/nflfymrrGp7flTr1w42VaL112Mx1WEz\u002B3Am6dYMkvWspWdfK6zfT0ciW6GNlaSCW1zlyHzgQACkEKQSOXYjKWJ7FMyo\u002BN22jlxrK645\u002BJHl9u7ul9zl/kCu/4DwL0SIJ4kYD2a5MbALFoyy9me9z7tPv9G367tAHB31xQhUOS2sjLN71Y/q2KJ\u002BoCbrpYaOo9W0dVaw6G68uKSkmLHrr8AKIRASoFg\u002BymlJC5jPLDGuBm/zg9b3zIpBgn4SqjakcthQ5GPMfuAIHemKIQgYoSYNv5mSjzkYXKCX\u002BPX\u002BCX\u002BMxO5UeTO7IUoTIJUnJUOxVlZqjgrPcJe5jQtiWFapK0EwXSQgdQAhpKlyCzCMAxua7e4Ev6KSC6EJYwDQLX63NWXwGwD/KLS0Ta9YhGJ5ehP3GQmM4OOQTQVJbapoRs6mBAMD/H\u002BSi9fH7\u002BCoLgQ\u002BM2Hx52ZXM4T1nLVsysZ7\u002Bh8lks/hVA9TYQDc0QDQSyXiTQU0mMZMktpGqob6Xv9YyodFUREvAAo9djClBlf/LPOHbvTeVidaWlwsBzOMjvl59FYK\u002BH5p0mqcaQuMZZ02tUOLh57mxcrTuGyuQ4sWYnqZRvB0cl5IVhorPVWHGkoOe2wq8yuGYRXKxBZP3ZviOTWMk\u002Bl63mzs5e3unsRYvtAVsNxgsPDg2N/3bkFoMxO3GV24p6ZzNkSamnVM7XV5RdOd/hY2zLZ0EySIS/WP0ewe4J8/vInnGs7jyrlXrzWIilGgkODI/e3gXuxGb//G\u002BN3b2C3qZQU22muKaLBb8PpUPAWldN36BJNzlYsQMidiElQ5OOoFQDTCY1UYgshBaYliabAEJIyl4q3xI7fFkA17ZimubfcfB0AAugGbCZgcCbNUsRCURTq/ZLmgE5US7IcirO0EWNxXdtTKqsj84AF96GQiqZb9rnxxXSlXcXRWCFwq3rSXxQLLS5HE\u002BFNLYuRMjIpzcr3hdaXF3bfC4A1PsfI2RO\u002BLzI5/Z14It28Fc\u002BytBYfnZze\u002BHFqbm0opxuPHtzr14b/uJbL9\u002BXXf8LCnE6KaQGDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-06T15:38:44.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaoCaoKPIChiNhanh.rpt",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\BaoCaoKPIChiNhanh.rpt",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\BaoCaoKPIChiNhanh.rpt",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\BaoCaoKPIChiNhanh.rpt",
+              "RelativeToolTip": "GUI_Jollibee\\BaoCaoKPIChiNhanh.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPESURBVDhPrZRLaFxVHMZ/59w7k8lkJpmZTDJ5m1pJ2iY0JoWA0aKFUK1dtF2I2ampoggiSHAjaHFVRBA3FXSjuJFaqDbFCl1Z00JNMkmahGIe5lHznplM7rxn7sNFHp1JuvQPH/f\u002Bz\u002BX73fP4OPB/lmVZIr9v6XjhzKs9736WP/akWpieHLz63eUP9o8DqPmNq9TjP9r6bGfbYT\u002BKIhEU/A\u002BAfzdijHgrqvVcNn37\u002BvdfxrYia/nflfymrrGp7flTr1w42VaL112Mx1WEz\u002B3Am6dYMkvWspWdfK6zfT0ciW6GNlaSCW1zlyHzgQACkEKQSOXYjKWJ7FMyo\u002BN22jlxrK645\u002BJHl9u7ul9zl/kCu/4DwL0SIJ4kYD2a5MbALFoyy9me9z7tPv9G367tAHB31xQhUOS2sjLN71Y/q2KJ\u002BoCbrpYaOo9W0dVaw6G68uKSkmLHrr8AKIRASoFg\u002BymlJC5jPLDGuBm/zg9b3zIpBgn4SqjakcthQ5GPMfuAIHemKIQgYoSYNv5mSjzkYXKCX\u002BPX\u002BCX\u002BMxO5UeTO7IUoTIJUnJUOxVlZqjgrPcJe5jQtiWFapK0EwXSQgdQAhpKlyCzCMAxua7e4Ev6KSC6EJYwDQLX63NWXwGwD/KLS0Ta9YhGJ5ehP3GQmM4OOQTQVJbapoRs6mBAMD/H\u002BSi9fH7\u002BCoLgQ\u002BM2Hx52ZXM4T1nLVsysZ7\u002Bh8lks/hVA9TYQDc0QDQSyXiTQU0mMZMktpGqob6Xv9YyodFUREvAAo9djClBlf/LPOHbvTeVidaWlwsBzOMjvl59FYK\u002BH5p0mqcaQuMZZ02tUOLh57mxcrTuGyuQ4sWYnqZRvB0cl5IVhorPVWHGkoOe2wq8yuGYRXKxBZP3ZviOTWMk\u002Bl63mzs5e3unsRYvtAVsNxgsPDg2N/3bkFoMxO3GV24p6ZzNkSamnVM7XV5RdOd/hY2zLZ0EySIS/WP0ewe4J8/vInnGs7jyrlXrzWIilGgkODI/e3gXuxGb//G\u002BN3b2C3qZQU22muKaLBb8PpUPAWldN36BJNzlYsQMidiElQ5OOoFQDTCY1UYgshBaYliabAEJIyl4q3xI7fFkA17ZimubfcfB0AAugGbCZgcCbNUsRCURTq/ZLmgE5US7IcirO0EWNxXdtTKqsj84AF96GQiqZb9rnxxXSlXcXRWCFwq3rSXxQLLS5HE\u002BFNLYuRMjIpzcr3hdaXF3bfC4A1PsfI2RO\u002BLzI5/Z14It28Fc\u002BytBYfnZze\u002BHFqbm0opxuPHtzr14b/uJbL9\u002BXXf8LCnE6KaQGDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-06T15:29:36.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BaoCaoDoanhThuNgay.rpt",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\BaoCaoDoanhThuNgay.rpt",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\BaoCaoDoanhThuNgay.rpt",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\BaoCaoDoanhThuNgay.rpt",
+              "RelativeToolTip": "GUI_Jollibee\\BaoCaoDoanhThuNgay.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPESURBVDhPrZRLaFxVHMZ/59w7k8lkJpmZTDJ5m1pJ2iY0JoWA0aKFUK1dtF2I2ampoggiSHAjaHFVRBA3FXSjuJFaqDbFCl1Z00JNMkmahGIe5lHznplM7rxn7sNFHp1JuvQPH/f\u002Bz\u002BX73fP4OPB/lmVZIr9v6XjhzKs9736WP/akWpieHLz63eUP9o8DqPmNq9TjP9r6bGfbYT\u002BKIhEU/A\u002BAfzdijHgrqvVcNn37\u002BvdfxrYia/nflfymrrGp7flTr1w42VaL112Mx1WEz\u002B3Am6dYMkvWspWdfK6zfT0ciW6GNlaSCW1zlyHzgQACkEKQSOXYjKWJ7FMyo\u002BN22jlxrK645\u002BJHl9u7ul9zl/kCu/4DwL0SIJ4kYD2a5MbALFoyy9me9z7tPv9G367tAHB31xQhUOS2sjLN71Y/q2KJ\u002BoCbrpYaOo9W0dVaw6G68uKSkmLHrr8AKIRASoFg\u002BymlJC5jPLDGuBm/zg9b3zIpBgn4SqjakcthQ5GPMfuAIHemKIQgYoSYNv5mSjzkYXKCX\u002BPX\u002BCX\u002BMxO5UeTO7IUoTIJUnJUOxVlZqjgrPcJe5jQtiWFapK0EwXSQgdQAhpKlyCzCMAxua7e4Ev6KSC6EJYwDQLX63NWXwGwD/KLS0Ta9YhGJ5ehP3GQmM4OOQTQVJbapoRs6mBAMD/H\u002BSi9fH7\u002BCoLgQ\u002BM2Hx52ZXM4T1nLVsysZ7\u002Bh8lks/hVA9TYQDc0QDQSyXiTQU0mMZMktpGqob6Xv9YyodFUREvAAo9djClBlf/LPOHbvTeVidaWlwsBzOMjvl59FYK\u002BH5p0mqcaQuMZZ02tUOLh57mxcrTuGyuQ4sWYnqZRvB0cl5IVhorPVWHGkoOe2wq8yuGYRXKxBZP3ZviOTWMk\u002Bl63mzs5e3unsRYvtAVsNxgsPDg2N/3bkFoMxO3GV24p6ZzNkSamnVM7XV5RdOd/hY2zLZ0EySIS/WP0ewe4J8/vInnGs7jyrlXrzWIilGgkODI/e3gXuxGb//G\u002BN3b2C3qZQU22muKaLBb8PpUPAWldN36BJNzlYsQMidiElQ5OOoFQDTCY1UYgshBaYliabAEJIyl4q3xI7fFkA17ZimubfcfB0AAugGbCZgcCbNUsRCURTq/ZLmgE5US7IcirO0EWNxXdtTKqsj84AF96GQiqZb9rnxxXSlXcXRWCFwq3rSXxQLLS5HE\u002BFNLYuRMjIpzcr3hdaXF3bfC4A1PsfI2RO\u002BLzI5/Z14It28Fc\u002BytBYfnZze\u002BHFqbm0opxuPHtzr14b/uJbL9\u002BXXf8LCnE6KaQGDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-06-06T15:31:36.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ET_BaoCaoKPI.cs",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\ET_Jollibee\\ET_BaoCaoKPI.cs",
+              "RelativeDocumentMoniker": "ET_Jollibee\\ET_BaoCaoKPI.cs",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\ET_Jollibee\\ET_BaoCaoKPI.cs",
+              "RelativeToolTip": "ET_Jollibee\\ET_BaoCaoKPI.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T13:56:08.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Jollibee_Data.dbml",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\DAL_Jollibee\\Jollibee_Data.dbml",
+              "RelativeDocumentMoniker": "DAL_Jollibee\\Jollibee_Data.dbml",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\DAL_Jollibee\\Jollibee_Data.dbml",
+              "RelativeToolTip": "DAL_Jollibee\\Jollibee_Data.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2026-06-06T09:37:49.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\App.config",
+              "RelativeDocumentMoniker": "GUI_Jollibee\\App.config",
+              "ToolTip": "D:\\Final\\Jollibee_v2\\Jollibee\\GUI_Jollibee\\App.config",
+              "RelativeToolTip": "GUI_Jollibee\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-02T00:57:05.073Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

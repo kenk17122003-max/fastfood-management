@@ -1,0 +1,34 @@
+D:\Jollibee\ET_Jollibee\bin\Debug\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\bin\Debug\ET_Jollibee.pdb
+D:\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.csproj.AssemblyReference.cache
+D:\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.csproj.CoreCompileInputs.cache
+D:\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.pdb
+D:\Jollibee\ET_Jollibee\bin\Jollibee_OrderFlow_Check\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\bin\Jollibee_OrderFlow_Check\ET_Jollibee.pdb
+D:\Jollibee\ET_Jollibee\bin\Jollibee_ReportFallback_Check\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\bin\Jollibee_ReportFallback_Check\ET_Jollibee.pdb
+D:\Jollibee\ET_Jollibee\bin\Jollibee_OrderInvoiceUI_Check\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\bin\Jollibee_OrderInvoiceUI_Check\ET_Jollibee.pdb
+D:\Jollibee\ET_Jollibee\bin\Jollibee_OrderPOSLayout_Check\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\bin\Jollibee_OrderPOSLayout_Check\ET_Jollibee.pdb
+D:\Jollibee\ET_Jollibee\bin\Jollibee_OrderNoApplyButtons_Check\ET_Jollibee.dll
+D:\Jollibee\ET_Jollibee\bin\Jollibee_OrderNoApplyButtons_Check\ET_Jollibee.pdb
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\ET_Jollibee\bin\Debug\ET_Jollibee.dll
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\ET_Jollibee\bin\Debug\ET_Jollibee.pdb
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.csproj.AssemblyReference.cache
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.csproj.CoreCompileInputs.cache
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.dll
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\Jollibee\ET_Jollibee\bin\Debug\ET_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\Jollibee\ET_Jollibee\bin\Debug\ET_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.csproj.AssemblyReference.cache
+D:\Final\Jollibee_v2\Jollibee\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.csproj.CoreCompileInputs.cache
+D:\Final\Jollibee_v2\Jollibee\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\ET_Jollibee\bin\Debug\ET_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\ET_Jollibee\bin\Debug\ET_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.csproj.AssemblyReference.cache
+D:\Final\Jollibee_v2\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.csproj.CoreCompileInputs.cache
+D:\Final\Jollibee_v2\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\ET_Jollibee\obj\Debug\ET_Jollibee.pdb

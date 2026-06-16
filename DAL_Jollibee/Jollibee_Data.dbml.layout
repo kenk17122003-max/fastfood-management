@@ -1,0 +1,647 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 17.5, 35.75" name="Jollibee_Data">
+  <DataContextMoniker Name="/Jollibee_DataDataContext" />
+  <nestedChildShapes>
+    <classShape Id="50d0b2d1-aa8a-49ce-9bae-cfca4c84b233" absoluteBounds="6.25, 22.75, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/BangPhanCong" />
+      <nestedChildShapes>
+        <elementListCompartment Id="712e8761-16e8-4c25-8517-689ee446692b" absoluteBounds="6.265, 23.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2927a219-1044-4596-8db5-166f1b2019ff" absoluteBounds="0.75, 14.375, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/VaiTro" />
+      <nestedChildShapes>
+        <elementListCompartment Id="935f28f9-0499-4350-b78b-49eb0e6287f9" absoluteBounds="0.765, 14.835, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3854e61d-4d84-4533-97bc-3bf41f2fa564" absoluteBounds="3.5, 19.875, 2, 1.9631982421875023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/CaLam" />
+      <nestedChildShapes>
+        <elementListCompartment Id="44795d21-f4eb-44a6-8c2d-89b35ecf6a37" absoluteBounds="3.515, 20.335, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="18570a1c-cf2d-47a9-8e27-bda9b669273e" absoluteBounds="9.25, 24.75, 2, 1.7708968098958309">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/Combo" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bfc560f1-0bab-49f7-8401-bced326ca75c" absoluteBounds="9.265, 25.21, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8415b253-fd96-413a-bbb0-67aecdee9581" absoluteBounds="15, 14.75, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ComboNhomTuyChon" />
+      <nestedChildShapes>
+        <elementListCompartment Id="84d35f43-7b97-446b-9afa-f42970e71e0b" absoluteBounds="15.015, 15.21, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" absoluteBounds="0.75, 19.875, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ChiNhanh" />
+      <nestedChildShapes>
+        <elementListCompartment Id="61bbc185-c423-45de-b2b1-336e1eaf9651" absoluteBounds="0.765, 20.335, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="009a5a35-d275-4740-bcc4-1f63ce473077" absoluteBounds="3.5, 32.25, 2, 3.3093082682291595">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ChiPhiVanHanh" />
+      <nestedChildShapes>
+        <elementListCompartment Id="37151694-14e8-469d-a24b-5f78a950fff7" absoluteBounds="3.515, 32.71, 1.9700000000000002, 2.7493082682291665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8ae5e40b-09e6-406c-985f-b1872fbb4dfb" absoluteBounds="12, 30.75, 2, 1.3862939453124987">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ChiTietCombo" />
+      <nestedChildShapes>
+        <elementListCompartment Id="83f870bd-793f-4f64-a0e4-a809a3bbc58c" absoluteBounds="12.015, 31.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="64459527-0363-490a-93a7-b3710d35b6c1" absoluteBounds="12, 22.875, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ChiTietDonHang" />
+      <nestedChildShapes>
+        <elementListCompartment Id="cd52d1c8-b0a8-48f2-ab1c-430c09e43c28" absoluteBounds="12.015, 23.335, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dfafe5eb-3429-48b4-acc4-60c9e75f95f4" absoluteBounds="14.75, 23.375, 2, 1.1939925130208309">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ChiTietDonHang_TuyChon" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d5711a82-506d-407d-98c4-a566aca50dba" absoluteBounds="14.765, 23.835, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="88761071-8f59-4d89-bc52-c80f9f79ff67" absoluteBounds="15, 28.5, 2, 1.9631982421875023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ChiTietGoiTiecSinhNhat" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8d52329a-17fc-41b0-9e88-eba8b7911ee7" absoluteBounds="15.015, 28.96, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dd1d8de5-a6d1-4f06-ad3a-74d087ce4cec" absoluteBounds="14.75, 16.875, 2, 1.3862939453125023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ChiTietPhieuXuat" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b7caf2c1-c0be-4cce-b835-1a885e8bf01f" absoluteBounds="14.765, 17.335, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e40c73c5-ea8f-471f-adf5-fc613820bdeb" absoluteBounds="6.25, 17.625, 2, 1.3862939453125023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ChiTietYeuCau" />
+      <nestedChildShapes>
+        <elementListCompartment Id="30a50aee-4af7-4c57-890d-e8fee9d1be26" absoluteBounds="6.265, 18.085, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0b6958ef-3c41-4565-bfc7-f66bd8ad848d" absoluteBounds="6.5, 32.625, 2, 1.1939925130208309">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/DanhMucMonAn" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c73f0755-ee46-4466-94d4-15bb1aab05a5" absoluteBounds="6.515, 33.085, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ae8e7325-31aa-4248-b493-7c882f3296d5" absoluteBounds="15, 25.5, 2, 1.7708968098958309">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/DinhMucNguyenLieu" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e3f8c220-5771-4620-96cd-18368a687cb5" absoluteBounds="15.015, 25.96, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" absoluteBounds="9.25, 18.5, 2, 4.8477197265625023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/DonHang" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ecb372fd-3085-4497-a654-cc240e3845ed" absoluteBounds="9.265, 18.96, 1.9700000000000002, 4.2877197265625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b2f4ce79-8bb6-46ff-86c0-87757ed2101d" absoluteBounds="0.75, 26.125, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/GoiTiecSinhNhat" />
+      <nestedChildShapes>
+        <elementListCompartment Id="eeee9dd1-e9df-4960-bebc-63f33fd2c64c" absoluteBounds="0.765, 26.585, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="beb3197a-e6d4-4eaf-a3e0-41bf5042d91a" absoluteBounds="3.75, 7.125, 2, 1.7708968098958335">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/HangThanhVien" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f560381a-6b33-47cb-b46a-7a58810b4546" absoluteBounds="3.765, 7.585, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d06ad824-db4c-448b-b738-6b1b803e464d" absoluteBounds="3.5, 22.625, 2, 1.9631982421875023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/KPI_ChiNhanh" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1329e047-f188-4dab-ad9a-12e2ee299b56" absoluteBounds="3.515, 23.085, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="83bc1264-51d9-4e57-8827-b5fe196aac17" absoluteBounds="6.5, 7, 2, 1.9631982421874996">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/KhachHang" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7a36df6b-f875-4642-8945-a8110afc6c5c" absoluteBounds="6.515, 7.46, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e2972f66-7287-4140-8d51-2791b0af915f" absoluteBounds="6.5, 20.25, 2, 1.3862939453125023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/KhoChiNhanh" />
+      <nestedChildShapes>
+        <elementListCompartment Id="218be779-6d7f-4f51-946a-4e117a954cc5" absoluteBounds="6.515, 20.71, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dccb1513-f0c8-402d-96e6-197cfb90fb96" absoluteBounds="3.5, 4.625, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/KhoTong" />
+      <nestedChildShapes>
+        <elementListCompartment Id="122c95e1-28be-4151-af09-54d519fd2e77" absoluteBounds="3.515, 5.085, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="033ba2b9-1a74-43ab-a147-4cf2fcb0c8fe" absoluteBounds="6.5, 25.75, 2, 1.9631982421875023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/KhuyenMai" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3c6ef786-d30c-4048-b2d9-82fabaea8d6d" absoluteBounds="6.515, 26.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0865a5f1-8322-459b-9529-3cc9a73b66b6" absoluteBounds="15, 19.75, 2, 2.3478011067708309">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/LichSuDiem" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0e3bde55-33d9-4ee0-9311-54dc7861df2e" absoluteBounds="15.015, 20.21, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b288e48d-7476-47b9-8f5b-5628ff5138f6" absoluteBounds="12, 20.125, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/LichSuDungVoucher" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9008762f-1679-4f9b-bc80-0ca5c265961d" absoluteBounds="12.015, 20.585, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="08867e66-8426-4efa-8fd2-59396b9beab8" absoluteBounds="12, 14.625, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/LichSuThaoTacDonHang" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6c9992bd-59b5-4031-a442-800bfd1a6243" absoluteBounds="12.015, 15.085, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1f19983c-c2de-4be7-8bb6-bdf990e2cf23" absoluteBounds="6.5, 28.5, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/MaVoucher" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d0604980-6f99-414d-bc1b-e1e4710f8d48" absoluteBounds="6.515, 28.96, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2a8c3ccb-0e5f-45aa-88d2-3d39531456e4" absoluteBounds="9.25, 32.25, 2, 1.9631982421875023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/MonAn" />
+      <nestedChildShapes>
+        <elementListCompartment Id="de9d1c6b-34cd-4590-afd3-cfd97f8458b8" absoluteBounds="9.265, 32.71, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="2b5e051b-e85b-4a16-b7e6-c85f74421e3d" absoluteBounds="3.5, 10.5, 2, 1.7708968098958344">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/NguyenLieu" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6b3f3331-db01-42e0-aa7c-2cd9f434e6df" absoluteBounds="3.515, 10.96, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6fe96d1b-8167-4cc9-b740-945fde988016" absoluteBounds="3.5, 13.75, 2, 2.5401025390625005">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/NhanVien" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e90470f2-2582-4bae-9923-5f85ec78a765" absoluteBounds="3.515, 14.21, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="45ceaf8c-6dc6-4138-a54b-69f0c531b827" absoluteBounds="9.25, 12.125, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/NhomTuyChon" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7126dfa7-97da-4e80-8fc1-7adc193534ca" absoluteBounds="9.265, 12.585, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="52e2041c-9541-4752-8327-70b53b2983cb" absoluteBounds="3.5, 25.5, 2, 2.9247054036458309">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/PhieuDatTiecSinhNhat" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bc85f22d-cb1c-4993-af7c-93441eb45f28" absoluteBounds="3.515, 25.96, 1.9700000000000002, 2.364705403645833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1062d763-8b47-4678-a683-ebdf1a956b5c" absoluteBounds="12, 17.625, 2, 1.7708968098958309">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/PhieuXuat" />
+      <nestedChildShapes>
+        <elementListCompartment Id="51105ed5-1479-4782-8fd5-fdb7e9666b35" absoluteBounds="12.015, 18.085, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="08cfdd96-dac1-4339-bbf1-16575e9535f0" absoluteBounds="3.5, 17.625, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/PhieuYeuCauNguyenLieu" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8dc2a785-121c-4ee7-8954-054a99c8f03a" absoluteBounds="3.515, 18.085, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e40f5d1b-bf14-439d-98b7-8cf8648fc04a" absoluteBounds="6.25, 14.125, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/TaiKhoan" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1d0af08b-59d8-4508-950b-8608362b566c" absoluteBounds="6.265, 14.585, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8dd6ad98-b086-48bf-b941-e1d42a3bc0f5" absoluteBounds="6.25, 10.625, 2, 1.3862939453124987">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/TonKhoTong" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fb5c7752-0497-48c0-8353-2d19126c0f6a" absoluteBounds="6.265, 11.085, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="9935d497-ee96-471f-bbcb-cd64998782e7" absoluteBounds="12, 12.125, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/TuyChon" />
+      <nestedChildShapes>
+        <elementListCompartment Id="94879886-8d51-4e31-b7b2-42a0488dfbc5" absoluteBounds="12.015, 12.585, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dfe9b5ec-c5db-4564-b354-f484b7288da0" absoluteBounds="12, 27.5, 2, 1.9631982421875023">
+      <DataClassMoniker Name="/Jollibee_DataDataContext/ThanhToan" />
+      <nestedChildShapes>
+        <elementListCompartment Id="394f09f0-a38f-43b0-843d-364e188034f6" absoluteBounds="12.015, 27.96, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.5 : 20.03125); (5.85416666666667 : 20.03125 : JumpStart); (6.14583333333333 : 20.03125 : JumpEnd); (6.34375 : 20.03125); (6.34375 : 22.75)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/CaLam/CaLam_BangPhanCong" />
+      <nodes>
+        <classShapeMoniker Id="3854e61d-4d84-4533-97bc-3bf41f2fa564" />
+        <classShapeMoniker Id="50d0b2d1-aa8a-49ce-9bae-cfca4c84b233" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(10.25 : 24.75); (10.25 : 23.5977197265625); (11.4489753589744 : 23.5977197265625 : JumpStart); (11.7083333333333 : 23.5977197265625 : JumpEnd); (11.75 : 23.5977197265625); (11.75 : 14.375); (14.2916666666667 : 14.375 : JumpStart); (14.4583333333333 : 14.375 : JumpEnd); (14.625 : 14.375); (14.625 : 15.3469962565104); (14.6666666666667 : 15.3469962565104 : JumpStart); (14.9270833333333 : 15.3469962565104 : JumpEnd); (15 : 15.3469962565104)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/Combo/Combo_ComboNhomTuyChon" />
+      <nodes>
+        <classShapeMoniker Id="18570a1c-cf2d-47a9-8e27-bda9b669273e" />
+        <classShapeMoniker Id="8415b253-fd96-413a-bbb0-67aecdee9581" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 20.8565991210938); (3.5 : 20.8565991210938)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiNhanh/ChiNhanh_CaLam" />
+      <nodes>
+        <classShapeMoniker Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" />
+        <classShapeMoniker Id="3854e61d-4d84-4533-97bc-3bf41f2fa564" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.71769230769231 : 22.0304996744792); (3.125 : 22.4378073667869); (3.125 : 33.9046541341146); (3.5 : 33.9046541341146)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiNhanh/ChiNhanh_ChiPhiVanHanh" />
+      <nodes>
+        <classShapeMoniker Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" />
+        <classShapeMoniker Id="009a5a35-d275-4740-bcc4-1f63ce473077" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(10.25 : 26.5208968098958); (10.25 : 31.4431469726563); (11.6041666666667 : 31.4431469726563 : JumpStart); (11.9270833333333 : 31.4431469726563 : JumpEnd); (12 : 31.4431469726563)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/Combo/Combo_ChiTietCombo" />
+      <nodes>
+        <classShapeMoniker Id="18570a1c-cf2d-47a9-8e27-bda9b669273e" />
+        <classShapeMoniker Id="8ae5e40b-09e6-406c-985f-b1872fbb4dfb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 25.7756987421875); (11.5416666666667 : 25.7756987421875 : JumpStart); (11.7708333333333 : 25.7756987421875 : JumpEnd); (11.8229166666667 : 25.7756987421875 : JumpStart); (11.9895833333333 : 25.7756987421875 : JumpEnd); (13 : 25.7756987421875); (13 : 25.0304996744792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/Combo/Combo_ChiTietDonHang" />
+      <nodes>
+        <classShapeMoniker Id="18570a1c-cf2d-47a9-8e27-bda9b669273e" />
+        <classShapeMoniker Id="64459527-0363-490a-93a7-b3710d35b6c1" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(14 : 23.9719962565104); (14.75 : 23.9719962565104)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiTietDonHang/ChiTietDonHang_ChiTietDonHang_TuyChon" />
+      <nodes>
+        <classShapeMoniker Id="64459527-0363-490a-93a7-b3710d35b6c1" />
+        <classShapeMoniker Id="dfafe5eb-3429-48b4-acc4-60c9e75f95f4" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(10.7812525 : 26.5208968098958); (10.7812525 : 29.9944482421875); (11.6041666666667 : 29.9944482421875 : JumpStart); (11.9270833333333 : 29.9944482421875 : JumpEnd); (15 : 29.9944482421875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/Combo/Combo_ChiTietGoiTiecSinhNhat" />
+      <nodes>
+        <classShapeMoniker Id="18570a1c-cf2d-47a9-8e27-bda9b669273e" />
+        <classShapeMoniker Id="88761071-8f59-4d89-bc52-c80f9f79ff67" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 26.2107977760417); (11.5416666666667 : 26.2107977760417 : JumpStart); (11.7708333333333 : 26.2107977760417 : JumpEnd); (11.8229166666667 : 26.2107977760417 : JumpStart); (11.9895833333333 : 26.2107977760417 : JumpEnd); (14.5416666666667 : 26.2107977760417 : JumpStart); (14.7083333333333 : 26.2107977760417 : JumpEnd); (15 : 26.2107977760417)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/Combo/Combo_DinhMucNguyenLieu" />
+      <nodes>
+        <classShapeMoniker Id="18570a1c-cf2d-47a9-8e27-bda9b669273e" />
+        <classShapeMoniker Id="ae8e7325-31aa-4248-b493-7c882f3296d5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 23.1113598632813); (11.5416666666667 : 23.1113598632813 : JumpStart); (11.8333333333333 : 23.1113598632813 : JumpEnd); (12 : 23.1113598632813)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/DonHang/DonHang_ChiTietDonHang" />
+      <nodes>
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+        <classShapeMoniker Id="64459527-0363-490a-93a7-b3710d35b6c1" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 21.76849609375); (5.85416666666667 : 21.76849609375 : JumpStart); (6.14583333333333 : 21.76849609375 : JumpEnd); (6.26041666666667 : 21.76849609375 : JumpStart); (6.42708333333333 : 21.76849609375 : JumpEnd); (7.41666666666667 : 21.76849609375 : JumpStart); (7.58333333333333 : 21.76849609375 : JumpEnd); (8.66666666666667 : 21.76849609375 : JumpStart); (8.95833333333333 : 21.76849609375 : JumpEnd); (8.97916666666667 : 21.76849609375 : JumpStart); (9.20833333333333 : 21.76849609375 : JumpEnd); (9.25 : 21.76849609375)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/CaLam/CaLam_DonHang" />
+      <nodes>
+        <classShapeMoniker Id="3854e61d-4d84-4533-97bc-3bf41f2fa564" />
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 21.9335767275641); (5.85416666666667 : 21.9335767275641 : JumpStart); (6.14583333333333 : 21.9335767275641 : JumpEnd); (6.26041666666667 : 21.9335767275641 : JumpStart); (6.42708333333333 : 21.9335767275641 : JumpEnd); (8.66666666666667 : 21.9335767275641 : JumpStart); (8.95833333333333 : 21.9335767275641 : JumpEnd); (8.97916666666667 : 21.9335767275641 : JumpStart); (9.20833333333333 : 21.9335767275641 : JumpEnd); (9.25 : 21.9335767275641)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiNhanh/ChiNhanh_DonHang" />
+      <nodes>
+        <classShapeMoniker Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" />
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 26.9142976888021); (3.04166666666667 : 26.9142976888021 : JumpStart); (3.20833333333333 : 26.9142976888021 : JumpEnd); (3.25 : 26.9142976888021); (3.25 : 28.6747054036458); (6.25 : 28.6747054036458); (6.25 : 27.9631982421875); (7.36079878205128 : 27.9631982421875 : JumpStart); (7.52746544871795 : 27.9631982421875 : JumpEnd); (8.90423765524839 : 27.9631982421875 : JumpStart); (9.12013509114583 : 27.9631982421875 : JumpEnd); (10.1666666666667 : 27.9631982421875 : JumpStart); (10.3333333333333 : 27.9631982421875 : JumpEnd); (10.6979191666667 : 27.9631982421875 : JumpStart); (10.8645858333333 : 27.9631982421875 : JumpEnd); (11.5416666666667 : 27.9631982421875 : JumpStart); (11.7083333333333 : 27.9631982421875 : JumpEnd); (11.75 : 27.9631982421875); (11.75 : 27.25); (11.7604166666667 : 27.25 : JumpStart); (11.9895833333333 : 27.25 : JumpEnd); (14.75 : 27.25); (14.75 : 27.5208968098958); (16 : 27.5208968098958); (16 : 28.5)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/GoiTiecSinhNhat/GoiTiecSinhNhat_ChiTietGoiTiecSinhNhat" />
+      <nodes>
+        <classShapeMoniker Id="b2f4ce79-8bb6-46ff-86c0-87757ed2101d" />
+        <classShapeMoniker Id="88761071-8f59-4d89-bc52-c80f9f79ff67" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(1.75 : 22.0304996744792); (1.75 : 23.6065991210938); (3.04166666666667 : 23.6065991210938 : JumpStart); (3.27083333333333 : 23.6065991210938 : JumpEnd); (3.5 : 23.6065991210938)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiNhanh/ChiNhanh_KPI_ChiNhanh" />
+      <nodes>
+        <classShapeMoniker Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" />
+        <classShapeMoniker Id="d06ad824-db4c-448b-b738-6b1b803e464d" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 8.92997388731971); (8.875 : 9.30497388731971); (8.875 : 20.102996046875); (8.97916666666667 : 20.102996046875 : JumpStart); (9.20833333333333 : 20.102996046875 : JumpEnd); (9.25 : 20.102996046875)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/KhachHang/KhachHang_DonHang" />
+      <nodes>
+        <classShapeMoniker Id="83bc1264-51d9-4e57-8827-b5fe196aac17" />
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.75 : 8.01044840494792); (6.26041666666667 : 8.01044840494792 : JumpStart); (6.42708333333333 : 8.01044840494792 : JumpEnd); (6.5 : 8.01044840494792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/HangThanhVien/HangThanhVien_KhachHang" />
+      <nodes>
+        <classShapeMoniker Id="beb3197a-e6d4-4eaf-a3e0-41bf5042d91a" />
+        <classShapeMoniker Id="83bc1264-51d9-4e57-8827-b5fe196aac17" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 22.0132907010216); (5.85416666666667 : 22.0132907010216 : JumpStart); (6.14583333333333 : 22.0132907010216 : JumpEnd); (6.26041666666667 : 22.0132907010216 : JumpStart); (6.42708333333333 : 22.0132907010216 : JumpEnd); (7.5 : 22.0132907010216); (7.5 : 21.6362939453125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiNhanh/ChiNhanh_KhoChiNhanh" />
+      <nodes>
+        <classShapeMoniker Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" />
+        <classShapeMoniker Id="e2972f66-7287-4140-8d51-2791b0af915f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 25.751509152494); (8.69107443490112 : 25.5604347175929 : JumpStart); (8.80892556509888 : 25.4425835873951 : JumpEnd); (8.875 : 25.376509152494); (8.875 : 20.9357460703125); (8.97916666666667 : 20.9357460703125 : JumpStart); (9.20833333333333 : 20.9357460703125 : JumpEnd); (9.25 : 20.9357460703125)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/KhuyenMai/KhuyenMai_DonHang" />
+      <nodes>
+        <classShapeMoniker Id="033ba2b9-1a74-43ab-a147-4cf2fcb0c8fe" />
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 21.9319482421875); (11.6666666666667 : 21.9319482421875 : JumpStart); (11.85498046875 : 21.9319482421875 : JumpEnd); (14.2916666666667 : 21.9319482421875 : JumpStart); (14.4583333333333 : 21.9319482421875 : JumpEnd); (15 : 21.9319482421875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/DonHang/DonHang_LichSuDiem" />
+      <nodes>
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+        <classShapeMoniker Id="0865a5f1-8322-459b-9529-3cc9a73b66b6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 7.95034712109375); (14.75 : 7.95034712109375); (14.75 : 16.625); (14.7604166666667 : 16.625 : JumpStart); (14.9270833333333 : 16.625 : JumpEnd); (17 : 16.625); (17 : 19.375); (16 : 19.375); (16 : 19.75)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/KhachHang/KhachHang_LichSuDiem" />
+      <nodes>
+        <classShapeMoniker Id="83bc1264-51d9-4e57-8827-b5fe196aac17" />
+        <classShapeMoniker Id="0865a5f1-8322-459b-9529-3cc9a73b66b6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 20.9142976888021); (11.6666666666667 : 20.9142976888021 : JumpStart); (11.8333333333333 : 20.9142976888021 : JumpEnd); (12 : 20.9142976888021)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/DonHang/DonHang_LichSuDungVoucher" />
+      <nodes>
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+        <classShapeMoniker Id="b288e48d-7476-47b9-8f5b-5628ff5138f6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(10.25 : 18.5); (10.25 : 15.6065991210938); (10.6979191666667 : 15.6065991210938 : JumpStart); (10.8645858333333 : 15.6065991210938 : JumpEnd); (11.6666666666667 : 15.6065991210938 : JumpStart); (11.8333333333333 : 15.6065991210938 : JumpEnd); (12 : 15.6065991210938)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/DonHang/DonHang_LichSuThaoTacDonHang" />
+      <nodes>
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+        <classShapeMoniker Id="08867e66-8426-4efa-8fd2-59396b9beab8" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 28.5); (9.125 : 27.875); (9.125 : 19.2702460234375); (9.25 : 19.2702460234375)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/MaVoucher/MaVoucher_DonHang" />
+      <nodes>
+        <classShapeMoniker Id="1f19983c-c2de-4be7-8bb6-bdf990e2cf23" />
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 28.5492297692308); (8.67422976923076 : 28.375); (10.1666666666667 : 28.375 : JumpStart); (10.3333333333333 : 28.375 : JumpEnd); (10.6979191666667 : 28.375 : JumpStart); (10.8645858333333 : 28.375 : JumpEnd); (11.625 : 28.375); (11.625 : 22.0785953776042); (11.6910744349011 : 22.012520942703 : JumpStart); (11.8089255650989 : 21.8946698125053 : JumpEnd); (12 : 21.7035953776042)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/MaVoucher/MaVoucher_LichSuDungVoucher" />
+      <nodes>
+        <classShapeMoniker Id="1f19983c-c2de-4be7-8bb6-bdf990e2cf23" />
+        <classShapeMoniker Id="b288e48d-7476-47b9-8f5b-5628ff5138f6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 8.93299419230769); (9.0625 : 9.49549419230769); (9.0625 : 27.8882692307692); (8.45076923076923 : 28.5)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/KhachHang/KhachHang_MaVoucher" />
+      <nodes>
+        <classShapeMoniker Id="83bc1264-51d9-4e57-8827-b5fe196aac17" />
+        <classShapeMoniker Id="1f19983c-c2de-4be7-8bb6-bdf990e2cf23" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(7.44413211538462 : 27.7131982421875); (7.44413211538462 : 28.5)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/KhuyenMai/KhuyenMai_MaVoucher" />
+      <nodes>
+        <classShapeMoniker Id="033ba2b9-1a74-43ab-a147-4cf2fcb0c8fe" />
+        <classShapeMoniker Id="1f19983c-c2de-4be7-8bb6-bdf990e2cf23" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 33.2315991210938); (13 : 33.2315991210938); (13 : 32.1362939453125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/MonAn/MonAn_ChiTietCombo" />
+      <nodes>
+        <classShapeMoniker Id="2a8c3ccb-0e5f-45aa-88d2-3d39531456e4" />
+        <classShapeMoniker Id="8ae5e40b-09e6-406c-985f-b1872fbb4dfb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.2182867976262 : 32.25); (11.6875 : 31.7807867976262); (11.6875 : 24.3141092005208); (11.8229166666667 : 24.3141092005208 : JumpStart); (11.9895833333333 : 24.3141092005208 : JumpEnd); (12 : 24.3141092005208)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/MonAn/MonAn_ChiTietDonHang" />
+      <nodes>
+        <classShapeMoniker Id="2a8c3ccb-0e5f-45aa-88d2-3d39531456e4" />
+        <classShapeMoniker Id="64459527-0363-490a-93a7-b3710d35b6c1" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(9.75 : 32.25); (9.75 : 30.2600757421875); (10.1666666666667 : 30.2600757421875 : JumpStart); (10.3333333333333 : 30.2600757421875 : JumpEnd); (11.6041666666667 : 30.2600757421875 : JumpStart); (11.9270833333333 : 30.2600757421875 : JumpEnd); (15 : 30.2600757421875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/MonAn/MonAn_ChiTietGoiTiecSinhNhat" />
+      <nodes>
+        <classShapeMoniker Id="2a8c3ccb-0e5f-45aa-88d2-3d39531456e4" />
+        <classShapeMoniker Id="88761071-8f59-4d89-bc52-c80f9f79ff67" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 32.3149355572416); (11.84375 : 31.7211855572416); (11.84375 : 26.7616513880208); (14.5416666666667 : 26.7616513880208 : JumpStart); (14.7083333333333 : 26.7616513880208 : JumpEnd); (15 : 26.7616513880208)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/MonAn/MonAn_DinhMucNguyenLieu" />
+      <nodes>
+        <classShapeMoniker Id="2a8c3ccb-0e5f-45aa-88d2-3d39531456e4" />
+        <classShapeMoniker Id="ae8e7325-31aa-4248-b493-7c882f3296d5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 33.2219962565104); (9.25 : 33.2219962565104)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/DanhMucMonAn/DanhMucMonAn_MonAn" />
+      <nodes>
+        <classShapeMoniker Id="0b6958ef-3c41-4565-bfc7-f66bd8ad848d" />
+        <classShapeMoniker Id="2a8c3ccb-0e5f-45aa-88d2-3d39531456e4" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 10.53125); (5.85416666666667 : 10.53125 : JumpStart); (6.02083333333333 : 10.53125 : JumpEnd); (6.26041666666667 : 10.53125 : JumpStart); (6.42708333333333 : 10.53125 : JumpEnd); (8.79166666666667 : 10.53125 : JumpStart); (8.95833333333333 : 10.53125 : JumpEnd); (8.97916666666667 : 10.53125 : JumpStart); (9.14583333333333 : 10.53125 : JumpEnd); (14.6666666666667 : 10.53125 : JumpStart); (14.8333333333333 : 10.53125 : JumpEnd); (14.84375 : 10.53125); (14.84375 : 16.875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NguyenLieu/NguyenLieu_ChiTietPhieuXuat" />
+      <nodes>
+        <classShapeMoniker Id="2b5e051b-e85b-4a16-b7e6-c85f74421e3d" />
+        <classShapeMoniker Id="dd1d8de5-a6d1-4f06-ad3a-74d087ce4cec" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 12.2708968098958); (5.875 : 12.6458968098958); (5.875 : 18.3181469726563); (5.97916666666667 : 18.3181469726563 : JumpStart); (6.14583333333333 : 18.3181469726563 : JumpEnd); (6.25 : 18.3181469726563)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NguyenLieu/NguyenLieu_ChiTietYeuCau" />
+      <nodes>
+        <classShapeMoniker Id="2b5e051b-e85b-4a16-b7e6-c85f74421e3d" />
+        <classShapeMoniker Id="e40c73c5-ea8f-471f-adf5-fc613820bdeb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.468748 : 12.2708968098958); (4.468748 : 13.5); (5.79166666666667 : 13.5 : JumpStart); (6.02083333333333 : 13.5 : JumpEnd); (7.16666666666667 : 13.5 : JumpStart); (7.33333333333333 : 13.5 : JumpEnd); (8.32291666666667 : 13.5 : JumpStart); (8.48958333333333 : 13.5 : JumpEnd); (8.75 : 13.5); (8.75 : 26.8958968098958); (8.97916666666667 : 26.8958968098958 : JumpStart); (9.20833333333333 : 26.8958968098958 : JumpEnd); (10.1666666666667 : 26.8958968098958 : JumpStart); (10.3333333333333 : 26.8958968098958 : JumpEnd); (10.6979191666667 : 26.8958968098958 : JumpStart); (10.8645858333333 : 26.8958968098958 : JumpEnd); (11.5416666666667 : 26.8958968098958 : JumpStart); (11.9895833333333 : 26.8958968098958 : JumpEnd); (14.625 : 26.8958968098958); (14.625 : 25.8241468880208); (15 : 25.8241468880208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NguyenLieu/NguyenLieu_DinhMucNguyenLieu" />
+      <nodes>
+        <classShapeMoniker Id="2b5e051b-e85b-4a16-b7e6-c85f74421e3d" />
+        <classShapeMoniker Id="ae8e7325-31aa-4248-b493-7c882f3296d5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 12.1410928776042); (5.85416666666667 : 12.1410928776042 : JumpStart); (6.02083333333333 : 12.1410928776042 : JumpEnd); (8.40625 : 12.1410928776042); (8.40625 : 20.25)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NguyenLieu/NguyenLieu_KhoChiNhanh" />
+      <nodes>
+        <classShapeMoniker Id="2b5e051b-e85b-4a16-b7e6-c85f74421e3d" />
+        <classShapeMoniker Id="e2972f66-7287-4140-8d51-2791b0af915f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.46769230769231 : 16.2901025390625); (5.81607443490112 : 16.6384846662713 : JumpStart); (5.99642556509888 : 16.8188357964691 : JumpEnd); (6.0625 : 16.8849102313702); (6.0625 : 23.8277498372396); (6.25 : 23.8277498372396)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NhanVien/NhanVien_BangPhanCong" />
+      <nodes>
+        <classShapeMoniker Id="6fe96d1b-8167-4cc9-b740-945fde988016" />
+        <classShapeMoniker Id="50d0b2d1-aa8a-49ce-9bae-cfca4c84b233" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 15.9653074967949); (5.79166666666667 : 15.9653074967949 : JumpStart); (6.02083333333333 : 15.9653074967949 : JumpEnd); (8.32291666666667 : 15.9653074967949 : JumpStart); (8.48958333333333 : 15.9653074967949 : JumpEnd); (8.66666666666667 : 15.9653074967949 : JumpStart); (8.95833333333333 : 15.9653074967949 : JumpEnd); (8.97916666666667 : 15.9653074967949 : JumpStart); (9.14583333333333 : 15.9653074967949 : JumpEnd); (9.7187475 : 15.9653074967949); (9.7187475 : 18.5)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NhanVien/NhanVien_DonHang" />
+      <nodes>
+        <classShapeMoniker Id="6fe96d1b-8167-4cc9-b740-945fde988016" />
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 13.90625); (5.79166666666667 : 13.90625 : JumpStart); (6.02083333333333 : 13.90625 : JumpEnd); (7.16666666666667 : 13.90625 : JumpStart); (7.33333333333333 : 13.90625 : JumpEnd); (8.32291666666667 : 13.90625 : JumpStart); (8.48958333333333 : 13.90625 : JumpEnd); (8.66666666666667 : 13.90625 : JumpStart); (8.95833333333333 : 13.90625 : JumpEnd); (8.97916666666667 : 13.90625 : JumpStart); (9.14583333333333 : 13.90625 : JumpEnd); (10.7812525 : 13.90625); (10.7812525 : 18.5)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NhanVien/NhanVien_DonHang1" />
+      <nodes>
+        <classShapeMoniker Id="6fe96d1b-8167-4cc9-b740-945fde988016" />
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 16.2270246159856); (5.79166666666667 : 16.2270246159856 : JumpStart); (6.02083333333333 : 16.2270246159856 : JumpEnd); (8.32291666666667 : 16.2270246159856 : JumpStart); (8.48958333333333 : 16.2270246159856 : JumpEnd); (8.66666666666667 : 16.2270246159856 : JumpStart); (8.95833333333333 : 16.2270246159856 : JumpEnd); (8.97916666666667 : 16.2270246159856 : JumpStart); (9.14583333333333 : 16.2270246159856 : JumpEnd); (9.63541416666667 : 16.2270246159856 : JumpStart); (9.80208083333333 : 16.2270246159856 : JumpEnd); (10.1666666666667 : 16.2270246159856 : JumpStart); (10.3333333333333 : 16.2270246159856 : JumpEnd); (10.6979191666667 : 16.2270246159856 : JumpStart); (10.8645858333333 : 16.2270246159856 : JumpEnd); (11.6666666666667 : 16.2270246159856 : JumpStart); (11.8333333333333 : 16.2270246159856 : JumpEnd); (12 : 16.2270246159856)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NhanVien/NhanVien_LichSuThaoTacDonHang" />
+      <nodes>
+        <classShapeMoniker Id="6fe96d1b-8167-4cc9-b740-945fde988016" />
+        <classShapeMoniker Id="08867e66-8426-4efa-8fd2-59396b9beab8" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 19.875); (3.125 : 19.5); (3.125 : 15.0200512695313); (3.16666666666667 : 15.0200512695313 : JumpStart); (3.33333333333333 : 15.0200512695313 : JumpEnd); (3.5 : 15.0200512695313)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiNhanh/ChiNhanh_NhanVien" />
+      <nodes>
+        <classShapeMoniker Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" />
+        <classShapeMoniker Id="6fe96d1b-8167-4cc9-b740-945fde988016" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 14.6350256347656); (3.16666666666667 : 14.6350256347656 : JumpStart); (3.33333333333333 : 14.6350256347656 : JumpEnd); (3.5 : 14.6350256347656)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/VaiTro/VaiTro_NhanVien" />
+      <nodes>
+        <classShapeMoniker Id="2927a219-1044-4596-8db5-166f1b2019ff" />
+        <classShapeMoniker Id="6fe96d1b-8167-4cc9-b740-945fde988016" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 13.7035953776042); (11.625 : 14.0785953776042); (14.6666666666667 : 14.0785953776042 : JumpStart); (14.9270833333333 : 14.0785953776042 : JumpEnd); (16 : 14.0785953776042); (16 : 14.75)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NhomTuyChon/NhomTuyChon_ComboNhomTuyChon" />
+      <nodes>
+        <classShapeMoniker Id="45ceaf8c-6dc6-4138-a54b-69f0c531b827" />
+        <classShapeMoniker Id="8415b253-fd96-413a-bbb0-67aecdee9581" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 26.7315996210937); (6.25 : 26.7315996210937); (6.25 : 25.5); (8.625 : 25.5); (8.625 : 24.5); (8.66666666666667 : 24.5 : JumpStart); (8.95833333333333 : 24.5 : JumpEnd); (8.97916666666667 : 24.5 : JumpStart); (9.20833333333333 : 24.5 : JumpEnd); (9.7500005 : 24.5); (9.7500005 : 23.3477197265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/PhieuDatTiecSinhNhat/PhieuDatTiecSinhNhat_DonHang" />
+      <nodes>
+        <classShapeMoniker Id="52e2041c-9541-4752-8327-70b53b2983cb" />
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 21.9335755975561); (3.1875 : 22.3710755975561); (3.1875 : 27.669501046224); (3.5 : 27.669501046224)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiNhanh/ChiNhanh_PhieuDatTiecSinhNhat" />
+      <nodes>
+        <classShapeMoniker Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" />
+        <classShapeMoniker Id="52e2041c-9541-4752-8327-70b53b2983cb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 26.457148844401); (3.04166666666667 : 26.457148844401 : JumpStart); (3.27083333333333 : 26.457148844401 : JumpEnd); (3.5 : 26.457148844401)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/GoiTiecSinhNhat/GoiTiecSinhNhat_PhieuDatTiecSinhNhat" />
+      <nodes>
+        <classShapeMoniker Id="b2f4ce79-8bb6-46ff-86c0-87757ed2101d" />
+        <classShapeMoniker Id="52e2041c-9541-4752-8327-70b53b2983cb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(6.5 : 8.9631982421875); (6.40267556509888 : 9.06052267708862 : JumpStart); (6.28482443490112 : 9.17837380728638 : JumpEnd); (6.125 : 9.3381982421875); (5.9375 : 9.3381982421875); (5.9375 : 25.0625); (5.5 : 25.5)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/KhachHang/KhachHang_PhieuDatTiecSinhNhat" />
+      <nodes>
+        <classShapeMoniker Id="83bc1264-51d9-4e57-8827-b5fe196aac17" />
+        <classShapeMoniker Id="52e2041c-9541-4752-8327-70b53b2983cb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(14 : 17.9431469726563); (14.2916666666667 : 17.9431469726563 : JumpStart); (14.4583333333333 : 17.9431469726563 : JumpEnd); (14.75 : 17.9431469726563)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/PhieuXuat/PhieuXuat_ChiTietPhieuXuat" />
+      <nodes>
+        <classShapeMoniker Id="1062d763-8b47-4678-a683-ebdf1a956b5c" />
+        <classShapeMoniker Id="dd1d8de5-a6d1-4f06-ad3a-74d087ce4cec" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(1.718748 : 19.875); (1.718748 : 19.4535953776042); (5.85416666666667 : 19.4535953776042 : JumpStart); (6.14583333333333 : 19.4535953776042 : JumpEnd); (8.32291666666667 : 19.4535953776042 : JumpStart); (8.48958333333333 : 19.4535953776042 : JumpEnd); (8.625 : 19.4535953776042); (8.625 : 18.25); (8.66666666666667 : 18.25 : JumpStart); (8.95833333333333 : 18.25 : JumpEnd); (8.97916666666667 : 18.25 : JumpStart); (9.14583333333333 : 18.25 : JumpEnd); (9.63541416666667 : 18.25 : JumpStart); (9.80208083333333 : 18.25 : JumpEnd); (10.1666666666667 : 18.25 : JumpStart); (10.3333333333333 : 18.25 : JumpEnd); (10.6979191666667 : 18.25 : JumpStart); (10.8645858333333 : 18.25 : JumpEnd); (11.625 : 18.25); (11.625 : 18.5104484049479); (11.6666666666667 : 18.5104484049479 : JumpStart); (11.8333333333333 : 18.5104484049479 : JumpEnd); (12 : 18.5104484049479)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiNhanh/ChiNhanh_PhieuXuat" />
+      <nodes>
+        <classShapeMoniker Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" />
+        <classShapeMoniker Id="1062d763-8b47-4678-a683-ebdf1a956b5c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 19.0156726074219); (11.6666666666667 : 19.0156726074219 : JumpStart); (11.8333333333333 : 19.0156726074219 : JumpEnd); (12 : 19.0156726074219)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/DonHang/DonHang_PhieuXuat" />
+      <nodes>
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+        <classShapeMoniker Id="1062d763-8b47-4678-a683-ebdf1a956b5c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 16.2239476929087); (5.81607443490112 : 16.5400221278098 : JumpStart); (5.99642556509888 : 16.7203732580075 : JumpEnd); (6.28125 : 17.0051976929087); (6.28125 : 17.25); (8.32291666666667 : 17.25 : JumpStart); (8.48958333333333 : 17.25 : JumpEnd); (8.66666666666667 : 17.25 : JumpStart); (8.95833333333333 : 17.25 : JumpEnd); (8.97916666666667 : 17.25 : JumpStart); (9.14583333333333 : 17.25 : JumpEnd); (9.63541416666667 : 17.25 : JumpStart); (9.80208083333333 : 17.25 : JumpEnd); (10.1666666666667 : 17.25 : JumpStart); (10.3333333333333 : 17.25 : JumpEnd); (10.6979191666667 : 17.25 : JumpStart); (10.8645858333333 : 17.25 : JumpEnd); (11.625 : 17.25); (11.6910744349011 : 17.3160744349011 : JumpStart); (11.8089255650989 : 17.4339255650989 : JumpEnd); (12 : 17.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NhanVien/NhanVien_PhieuXuat" />
+      <nodes>
+        <classShapeMoniker Id="6fe96d1b-8167-4cc9-b740-945fde988016" />
+        <classShapeMoniker Id="1062d763-8b47-4678-a683-ebdf1a956b5c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 17.9090734863281); (5.79166666666667 : 17.9090734863281 : JumpStart); (6.14583333333333 : 17.9090734863281 : JumpEnd); (6.25 : 17.9090734863281)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/PhieuYeuCauNguyenLieu/PhieuYeuCauNguyenLieu_ChiTietYeuCau" />
+      <nodes>
+        <classShapeMoniker Id="08cfdd96-dac1-4339-bbf1-16575e9535f0" />
+        <classShapeMoniker Id="e40c73c5-ea8f-471f-adf5-fc613820bdeb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(1.2031215 : 19.875); (1.2031215 : 18.4142976888021); (3.04166666666667 : 18.4142976888021 : JumpStart); (3.20833333333333 : 18.4142976888021 : JumpEnd); (3.5 : 18.4142976888021)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/ChiNhanh/ChiNhanh_PhieuYeuCauNguyenLieu" />
+      <nodes>
+        <classShapeMoniker Id="bea4aaf9-b58b-4e78-835c-39c39b2ff1b1" />
+        <classShapeMoniker Id="08cfdd96-dac1-4339-bbf1-16575e9535f0" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 14.9142976888021); (5.79166666666667 : 14.9142976888021 : JumpStart); (6.02083333333333 : 14.9142976888021 : JumpEnd); (6.25 : 14.9142976888021)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NhanVien/NhanVien_TaiKhoan" />
+      <nodes>
+        <classShapeMoniker Id="6fe96d1b-8167-4cc9-b740-945fde988016" />
+        <classShapeMoniker Id="e40f5d1b-bf14-439d-98b7-8cf8648fc04a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 15.294521391276); (3.04166666666667 : 15.294521391276 : JumpStart); (3.20833333333333 : 15.294521391276 : JumpEnd); (3.25 : 15.294521391276); (3.25 : 13.25); (4.38541466666667 : 13.25 : JumpStart); (4.55208133333333 : 13.25 : JumpEnd); (5.79166666666667 : 13.25 : JumpStart); (6.02083333333333 : 13.25 : JumpEnd); (7.25 : 13.25); (7.25 : 14.125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/VaiTro/VaiTro_TaiKhoan" />
+      <nodes>
+        <classShapeMoniker Id="2927a219-1044-4596-8db5-166f1b2019ff" />
+        <classShapeMoniker Id="e40f5d1b-bf14-439d-98b7-8cf8648fc04a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 5.31814697265625); (6.34375 : 5.31814697265625); (6.34375 : 10.625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/KhoTong/KhoTong_TonKhoTong" />
+      <nodes>
+        <classShapeMoniker Id="dccb1513-f0c8-402d-96e6-197cfb90fb96" />
+        <classShapeMoniker Id="8dd6ad98-b086-48bf-b941-e1d42a3bc0f5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 11.3181469726562); (5.85416666666667 : 11.3181469726562 : JumpStart); (6.02083333333333 : 11.3181469726562 : JumpEnd); (6.25 : 11.3181469726562)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NguyenLieu/NguyenLieu_TonKhoTong" />
+      <nodes>
+        <classShapeMoniker Id="2b5e051b-e85b-4a16-b7e6-c85f74421e3d" />
+        <classShapeMoniker Id="8dd6ad98-b086-48bf-b941-e1d42a3bc0f5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(14 : 13.7035953776042); (14.375 : 14.0785953776042); (14.375 : 23.6422461282552); (14.75 : 23.6422461282552)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/TuyChon/TuyChon_ChiTietDonHang_TuyChon" />
+      <nodes>
+        <classShapeMoniker Id="9935d497-ee96-471f-bbcb-cd64998782e7" />
+        <classShapeMoniker Id="dfafe5eb-3429-48b4-acc4-60c9e75f95f4" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 12.8830451888021); (12 : 12.8830451888021)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/NhomTuyChon/NhomTuyChon_TuyChon" />
+      <nodes>
+        <classShapeMoniker Id="45ceaf8c-6dc6-4138-a54b-69f0c531b827" />
+        <classShapeMoniker Id="9935d497-ee96-471f-bbcb-cd64998782e7" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 23.3154110342548); (11.5660744349011 : 23.6314854691559 : JumpStart); (11.6839255650989 : 23.7493365993537 : JumpEnd); (11.90625 : 23.9716610342548); (11.90625 : 28.9190986210938); (12 : 28.9190986210938)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Jollibee_DataDataContext/DonHang/DonHang_ThanhToan" />
+      <nodes>
+        <classShapeMoniker Id="588c62ed-5b10-4c1e-a4e0-261a02c4ff19" />
+        <classShapeMoniker Id="dfe9b5ec-c5db-4564-b354-f484b7288da0" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

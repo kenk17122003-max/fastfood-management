@@ -1,0 +1,83 @@
+D:\Jollibee\BUS_Jollibee\bin\Debug\BUS_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Debug\BUS_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Debug\ET_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.dll.config
+D:\Jollibee\BUS_Jollibee\bin\Debug\ET_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.csproj.AssemblyReference.cache
+D:\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.csproj.CoreCompileInputs.cache
+D:\Jollibee\BUS_Jollibee\obj\Debug\BUS_Joll.48B148F5.Up2Date
+D:\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderFlow_Check\BUS_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderFlow_Check\BUS_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderFlow_Check\DAL_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderFlow_Check\ET_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderFlow_Check\DAL_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderFlow_Check\DAL_Jollibee.dll.config
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderFlow_Check\ET_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_ReportFallback_Check\BUS_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_ReportFallback_Check\BUS_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_ReportFallback_Check\DAL_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_ReportFallback_Check\ET_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_ReportFallback_Check\DAL_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_ReportFallback_Check\DAL_Jollibee.dll.config
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_ReportFallback_Check\ET_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderInvoiceUI_Check\BUS_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderInvoiceUI_Check\BUS_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderInvoiceUI_Check\DAL_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderInvoiceUI_Check\ET_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderInvoiceUI_Check\DAL_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderInvoiceUI_Check\DAL_Jollibee.dll.config
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderInvoiceUI_Check\ET_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderPOSLayout_Check\BUS_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderPOSLayout_Check\BUS_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderPOSLayout_Check\DAL_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderPOSLayout_Check\ET_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderPOSLayout_Check\DAL_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderPOSLayout_Check\DAL_Jollibee.dll.config
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderPOSLayout_Check\ET_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderNoApplyButtons_Check\BUS_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderNoApplyButtons_Check\BUS_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderNoApplyButtons_Check\DAL_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderNoApplyButtons_Check\ET_Jollibee.dll
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderNoApplyButtons_Check\DAL_Jollibee.pdb
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderNoApplyButtons_Check\DAL_Jollibee.dll.config
+D:\Jollibee\BUS_Jollibee\bin\Jollibee_OrderNoApplyButtons_Check\ET_Jollibee.pdb
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\BUS_Jollibee.dll
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\BUS_Jollibee.pdb
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.dll
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\ET_Jollibee.dll
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.pdb
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.dll.config
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\ET_Jollibee.pdb
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.csproj.AssemblyReference.cache
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.csproj.CoreCompileInputs.cache
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Joll.48B148F5.Up2Date
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.dll
+C:\Users\Tran Khai\Downloads\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\BUS_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\BUS_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\ET_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.dll.config
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\bin\Debug\ET_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.csproj.AssemblyReference.cache
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.csproj.CoreCompileInputs.cache
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Joll.48B148F5.Up2Date
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\bin\Debug\BUS_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\bin\Debug\BUS_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\bin\Debug\ET_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\bin\Debug\DAL_Jollibee.dll.config
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\bin\Debug\ET_Jollibee.pdb
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.csproj.AssemblyReference.cache
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.csproj.CoreCompileInputs.cache
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\obj\Debug\BUS_Joll.48B148F5.Up2Date
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.dll
+D:\Final\Jollibee_v2\Jollibee\BUS_Jollibee\obj\Debug\BUS_Jollibee.pdb

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="HoaDonBanHangDataSet"
+    targetNamespace="http://tempuri.org/HoaDonBanHangDataSet.xsd"
+    xmlns:mstns="http://tempuri.org/HoaDonBanHangDataSet.xsd"
+    xmlns="http://tempuri.org/HoaDonBanHangDataSet.xsd"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:msdata="urn:schemas-microsoft-com:xml-msdata"
+    attributeFormDefault="qualified"
+    elementFormDefault="qualified">
+  <xs:element name="HoaDonBanHangDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="HoaDon">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaDonHang" type="xs:int" minOccurs="0" />
+              <xs:element name="NgayLap" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="TenChiNhanh" type="xs:string" minOccurs="0" />
+              <xs:element name="TenNhanVien" type="xs:string" minOccurs="0" />
+              <xs:element name="TenKhachHang" type="xs:string" minOccurs="0" />
+              <xs:element name="DienThoaiKhachHang" type="xs:string" minOccurs="0" />
+              <xs:element name="LoaiDonHang" type="xs:string" minOccurs="0" />
+              <xs:element name="KenhDatHang" type="xs:string" minOccurs="0" />
+              <xs:element name="GhiChuNhanDien" type="xs:string" minOccurs="0" />
+              <xs:element name="SDTGiaoHang" type="xs:string" minOccurs="0" />
+              <xs:element name="DiaChiGiaoHang" type="xs:string" minOccurs="0" />
+              <xs:element name="MaPhieuDatTiec" type="xs:int" minOccurs="0" />
+              <xs:element name="TenBeDatTiec" type="xs:string" minOccurs="0" />
+              <xs:element name="TongTienGoc" type="xs:decimal" minOccurs="0" />
+              <xs:element name="GiamGia" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TongThanhToan" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TongDaThanhToan" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ConLai" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TrangThaiDonHang" type="xs:string" minOccurs="0" />
+              <xs:element name="TrangThaiThanhToan" type="xs:string" minOccurs="0" />
+              <xs:element name="ThoiGianIn" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ChiTietHoaDon">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaDonHang" type="xs:int" minOccurs="0" />
+              <xs:element name="STT" type="xs:int" minOccurs="0" />
+              <xs:element name="LoaiSanPham" type="xs:string" minOccurs="0" />
+              <xs:element name="TenSanPham" type="xs:string" minOccurs="0" />
+              <xs:element name="TuyChon" type="xs:string" minOccurs="0" />
+              <xs:element name="SoLuong" type="xs:int" minOccurs="0" />
+              <xs:element name="DonGia" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ThanhTien" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ThanhToanHoaDon">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaDonHang" type="xs:int" minOccurs="0" />
+              <xs:element name="MaThanhToan" type="xs:int" minOccurs="0" />
+              <xs:element name="PhuongThuc" type="xs:string" minOccurs="0" />
+              <xs:element name="SoTien" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ThoiGian" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="TrangThai" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
